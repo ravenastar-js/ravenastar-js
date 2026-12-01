@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="img/dev-coffee.svg" alt="banner" width="320" />
+<img src="img/code-coffee.svg" alt="banner" width="320" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=6EFFA8&background=6EFFA800&center=true&vCenter=true&repeat=false&width=735&lines=Hello+World%2C+I'm+RavenaStar.)](https://git.io/typing-svg)
 
