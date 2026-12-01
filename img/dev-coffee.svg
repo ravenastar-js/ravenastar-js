@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Setup de desenvolvedora com laptop e café">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Setup de desenvolvedora com laptop, links xrav.win e ravenastar.com e café">
   <defs>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#6effa8" stop-opacity=".28"/>
@@ -8,10 +8,44 @@
       <stop offset="0" stop-color="#0d2018"/>
       <stop offset="1" stop-color="#08120d"/>
     </linearGradient>
+    <!-- mesmo gradiente da tela, em coordenadas absolutas (usado nas máscaras de digitação) -->
+    <linearGradient id="screenU" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="178">
+      <stop offset="0" stop-color="#0d2018"/>
+      <stop offset="1" stop-color="#08120d"/>
+    </linearGradient>
+    <!-- shimmer do skeleton -->
+    <linearGradient id="shimmer" gradientUnits="userSpaceOnUse" x1="-60" y1="0" x2="60" y2="0">
+      <stop offset="0" stop-color="#1b3a2a"/>
+      <stop offset=".5" stop-color="#3f8f62"/>
+      <stop offset="1" stop-color="#1b3a2a"/>
+      <animate attributeName="x1" dur="1.4s" values="40;280" repeatCount="indefinite"/>
+      <animate attributeName="x2" dur="1.4s" values="160;400" repeatCount="indefinite"/>
+    </linearGradient>
+    <!-- fumaça: some no topo, mais densa na base -->
+    <linearGradient id="steamFade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#d6f5e3" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#6effa8" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#6effa8" stop-opacity="0"/>
+    </linearGradient>
+    <!-- turbulência viva que ondula a fumaça -->
+    <filter id="smoke" x="-60%" y="-30%" width="220%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="2" seed="4" result="n">
+        <animate attributeName="baseFrequency" dur="7s" values="0.02 0.05;0.03 0.035;0.02 0.05" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation=".7"/>
+    </filter>
+    <filter id="soften" x="-100%" y="-30%" width="300%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="bglow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation=".6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
     <clipPath id="screenClip"><rect x="62" y="62" width="196" height="116" rx="6"/></clipPath>
   </defs>
 
   <style>
+    text { font-family: "Fira Code", "JetBrains Mono", ui-monospace, monospace; }
+
     .twinkle { animation: twinkle 3s ease-in-out infinite; }
     .t2 { animation-delay: .8s; } .t3 { animation-delay: 1.6s; } .t4 { animation-delay: 2.2s; }
     @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
@@ -19,24 +53,62 @@
     .glow { animation: pulse 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes pulse { 0%,100% { opacity: .7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
 
-    .code { transform-box: fill-box; transform-origin: left center; animation: type 6s steps(14, end) infinite; }
-    .c2 { animation-delay: .5s; } .c3 { animation-delay: 1s; } .c4 { animation-delay: 1.5s; }
-    .c5 { animation-delay: 2s; } .c6 { animation-delay: 2.5s; } .c7 { animation-delay: 3s; }
-    @keyframes type { 0% { transform: scaleX(0); opacity: 1; } 35%,85% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+    /* texto digitado na tela: uma máscara desliza revelando caractere por caractere */
+    .typing { animation: fadeall 12.0s infinite; }
+    @keyframes fadeall { 0%,86% { opacity: 1; } 94%,99.9% { opacity: 0; } 100% { opacity: 1; } }
+        @keyframes sk0{0%,3.33%{opacity:1}5.13%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty0{0%,3.33%{transform:translateX(0);animation-timing-function:steps(12,end)}10.33%,99%{transform:translateX(68.8px)}100%{transform:translateX(0)}}
+    .cv0{animation:ty0 12.0s infinite;--full:68.8px}
+    @keyframes sk1{0%,13.25%{opacity:1}15.05%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty1{0%,13.25%{transform:translateX(0);animation-timing-function:steps(10,end)}19.08%,99%{transform:translateX(58.0px)}100%{transform:translateX(0)}}
+    .cv1{animation:ty1 12.0s infinite;--full:58.0px}
+    @keyframes sk2{0%,22.00%{opacity:1}23.80%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty2{0%,22.00%{transform:translateX(0);animation-timing-function:steps(16,end)}31.33%,99%{transform:translateX(90.4px)}100%{transform:translateX(0)}}
+    .cv2{animation:ty2 12.0s infinite;--full:90.4px}
+    @keyframes sk3{0%,34.25%{opacity:1}36.05%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty3{0%,34.25%{transform:translateX(0);animation-timing-function:steps(23,end)}47.67%,99%{transform:translateX(128.2px)}100%{transform:translateX(0)}}
+    .cv3{animation:ty3 12.0s infinite;--full:128.2px}
+    @keyframes sk4{0%,50.58%{opacity:1}52.38%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty4{0%,50.58%{transform:translateX(0);animation-timing-function:steps(14,end)}58.75%,99%{transform:translateX(79.6px)}100%{transform:translateX(0)}}
+    .cv4{animation:ty4 12.0s infinite;--full:79.6px}
+    @keyframes sk5{0%,61.67%{opacity:1}63.47%,94%{opacity:0}99%,100%{opacity:1}}
+    @keyframes ty5{0%,61.67%{transform:translateX(0);animation-timing-function:steps(1,end)}65.83%,99%{transform:translateX(9.4px)}100%{transform:translateX(0)}}
+    .cv5{animation:ty5 12.0s infinite;--full:9.4px}
+    @keyframes curwin{0%,67.08%{opacity:0}67.58%,86%{opacity:1}94%,100%{opacity:0}}
 
+    .sk { animation-duration: 12.0s; animation-iteration-count: infinite; }
+        .sk0{animation-name:sk0}
+    .sk1{animation-name:sk1}
+    .sk2{animation-name:sk2}
+    .sk3{animation-name:sk3}
+    .sk4{animation-name:sk4}
+    .sk5{animation-name:sk5}
+
+    .cursorwin { animation: curwin 12.0s infinite; }
     .cursor { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 0%,50% { opacity: 1; } 51%,100% { opacity: 0; } }
 
-    .steam { fill: none; stroke: #6effa8; stroke-width: 3; stroke-linecap: round;
-             transform-box: fill-box; transform-origin: center bottom;
-             opacity: 0; animation: rise 3.2s ease-in-out infinite; }
-    .s2 { animation-delay: 1s; } .s3 { animation-delay: 2s; }
+    /* fumaça */
+    .wisp { fill: none; stroke: url(#steamFade); stroke-linecap: round;
+             transform-box: fill-box; transform-origin: 50% 100%;
+             opacity: 0; animation: rise 4s ease-in-out infinite; }
+    .wisp.soft { stroke-width: 7; }
+    .wisp.thin { stroke-width: 2.2; }
     @keyframes rise {
-      0%   { opacity: 0;  transform: translateY(6px)   scaleX(1)    skewX(0deg); }
-      25%  { opacity: .9; transform: translateY(-4px)  scaleX(1.15) skewX(6deg); }
-      60%  { opacity: .6; transform: translateY(-16px) scaleX(.85)  skewX(-6deg); }
-      100% { opacity: 0;  transform: translateY(-30px) scaleX(1.2)  skewX(4deg); }
+      0%   { opacity: 0;  transform: translate(0,10px)   scale(.8,.7); }
+      18%  { opacity: .85; transform: translate(3px,-2px) scale(1,1); }
+      42%  { opacity: .75; transform: translate(-4px,-16px) scale(1.1,1.05); }
+      68%  { opacity: .4;  transform: translate(5px,-32px) scale(1.25,1.1); }
+      100% { opacity: 0;  transform: translate(-3px,-52px) scale(1.5,1.2); }
     }
+    .puff { fill: #d6f5e3; opacity: 0; animation: puff 3.6s ease-out infinite; }
+    @keyframes puff {
+      0%   { opacity: 0;  transform: translate(0,0) scale(.6); }
+      20%  { opacity: .7; }
+      100% { opacity: 0;  transform: translate(6px,-46px) scale(1.6); }
+    }
+    .heat { fill: #6effa8; opacity: .1; animation: heat 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes heat { 0%,100% { opacity: .05; transform: scale(.9); } 50% { opacity: .22; transform: scale(1.15); } }
 
     .heart { transform-box: fill-box; transform-origin: center; animation: beat 1.6s ease-in-out infinite; }
     @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.25); } 30% { transform: scale(1); } }
@@ -44,7 +116,14 @@
     .float { animation: float 4s ease-in-out infinite; }
     @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
 
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .steam { opacity: .6; } }
+    .link { animation: linkglow 3s ease-in-out infinite; }
+    @keyframes linkglow { 0%,100% { fill-opacity: .75; } 50% { fill-opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .wisp { opacity: .5; } .cursorwin { opacity: 1; }
+      [class^="cv"], .cv { transform: translateX(400px); } .sk { display: none; }
+    }
   </style>
 
   <!-- fundo -->
@@ -62,7 +141,7 @@
   </g>
 
   <!-- símbolos flutuantes -->
-  <g font-family="Fira Code, monospace" font-weight="700" fill="#6effa8" fill-opacity=".55">
+  <g font-weight="700" fill="#6effa8" fill-opacity=".55">
     <text class="float" x="276" y="70" font-size="22">&lt;/&gt;</text>
     <text class="float" style="animation-delay:1.3s" x="22" y="64" font-size="18">{ }</text>
   </g>
@@ -75,14 +154,33 @@
     <circle cx="72" cy="69" r="3" fill="#6effa8"/>
     <circle cx="82" cy="69" r="3" fill="#2fbf71"/>
     <circle cx="92" cy="69" r="3" fill="#1b5c3a"/>
+    <!-- título da janela, estilo barra de terminal -->
+    <text x="104" y="71.4" font-size="6.5" fill="#a9cdb8" fill-opacity=".75">xrav@kali: ~/links — bash</text>
 
-    <rect class="code"      x="74" y="88"  width="90"  height="6" rx="3" fill="#6effa8"/>
-    <rect class="code c2"   x="86" y="102" width="120" height="6" rx="3" fill="#2fbf71"/>
-    <rect class="code c3"   x="86" y="116" width="70"  height="6" rx="3" fill="#d6f5e3" fill-opacity=".7"/>
-    <rect class="code c4"   x="98" y="130" width="100" height="6" rx="3" fill="#6effa8"/>
-    <rect class="code c5"   x="86" y="144" width="56"  height="6" rx="3" fill="#2fbf71"/>
-    <rect class="code c6"   x="74" y="158" width="40"  height="6" rx="3" fill="#6effa8"/>
-    <rect class="cursor" x="120" y="156" width="6" height="10" fill="#6effa8"/>
+    <g class="typing">
+    <text x="74" y="94" font-size="9" fill="#6effa8">$ ./links.sh</text>
+    <rect class="cv cv0" x="72" y="84" width="200" height="13" fill="url(#screenU)"/>
+    <text x="74" y="109" font-size="9" fill="#89CFF0" text-decoration="underline" filter="url(#bglow)">> xrav.win</text>
+    <rect class="cv cv1" x="72" y="99" width="200" height="13" fill="url(#screenU)"/>
+    <text x="74" y="124" font-size="9" fill="#89CFF0" text-decoration="underline" filter="url(#bglow)">> ravenastar.com</text>
+    <rect class="cv cv2" x="72" y="114" width="200" height="13" fill="url(#screenU)"/>
+    <text x="74" y="139" font-size="9" fill="#89CFF0" text-decoration="underline" filter="url(#bglow)">> github.com/ravenastar</text>
+    <rect class="cv cv3" x="72" y="129" width="200" height="13" fill="url(#screenU)"/>
+    <text x="74" y="154" font-size="9" fill="#2fbf71">✓ build passed</text>
+    <rect class="cv cv4" x="72" y="144" width="200" height="13" fill="url(#screenU)"/>
+    <text x="74" y="169" font-size="9" fill="#6effa8">$</text>
+    <rect class="cv cv5" x="72" y="159" width="200" height="13" fill="url(#screenU)"/>
+    </g>
+    <!-- skeleton: placeholders com shimmer que dão lugar ao texto -->
+    <g class="skeleton">
+    <rect class="sk sk0" x="74" y="87" width="64.8" height="7" rx="3.5" fill="url(#shimmer)"/>
+    <rect class="sk sk1" x="74" y="102" width="54.0" height="7" rx="3.5" fill="url(#shimmer)"/>
+    <rect class="sk sk2" x="74" y="117" width="86.4" height="7" rx="3.5" fill="url(#shimmer)"/>
+    <rect class="sk sk3" x="74" y="132" width="124.2" height="7" rx="3.5" fill="url(#shimmer)"/>
+    <rect class="sk sk4" x="74" y="147" width="75.6" height="7" rx="3.5" fill="url(#shimmer)"/>
+    <rect class="sk sk5" x="74" y="162" width="5.4" height="7" rx="3.5" fill="url(#shimmer)"/>
+    </g>
+    <g class="cursorwin"><rect class="cursor" x="85.8" y="160" width="5" height="10" fill="#6effa8"/></g>
   </g>
   <path d="M40 184 H280 L270 198 Q268 202 262 202 H58 Q52 202 50 198 Z" fill="#1b3a2a" stroke="#6effa8" stroke-width="2" stroke-linejoin="round"/>
   <rect x="140" y="184" width="40" height="4" rx="2" fill="#6effa8" fill-opacity=".5"/>
@@ -93,26 +191,39 @@
 
   <!-- caneca -->
   <g>
-    <g transform="translate(312 162)">
-      <path class="steam"      d="M0 0 C -7 -8, 7 -16, 0 -24 S -7 -40, 0 -46"/>
-    </g>
-    <g transform="translate(327 162)">
-      <path class="steam s2"   d="M0 0 C 7 -8, -7 -16, 0 -24 S 7 -40, 0 -46"/>
-    </g>
-    <g transform="translate(342 162)">
-      <path class="steam s3"   d="M0 0 C -7 -8, 7 -16, 0 -24 S -7 -40, 0 -46"/>
+    <!-- calor subindo -->
+    <ellipse class="heat" cx="327" cy="130" rx="34" ry="30" filter="url(#soften)"/>
+    <!-- fumaça -->
+    <g filter="url(#smoke)">
+      <g transform="translate(308 154)"><path class="wisp soft" style="animation-delay:0.0s;animation-duration:4.2s" d="M0 0 C -6 -9, 6 -17, 0 -26 S -6 -42, 0 -50"/></g>
+      <g transform="translate(318 154)"><path class="wisp soft" style="animation-delay:1.4s;animation-duration:3.8s" d="M0 0 C 6 -9, -6 -17, 0 -26 S 6 -42, 0 -52"/></g>
+      <g transform="translate(327 154)"><path class="wisp soft" style="animation-delay:0.7s;animation-duration:4.6s" d="M0 0 C -7 -10, 7 -18, 0 -28 S -7 -44, 0 -56"/></g>
+      <g transform="translate(336 154)"><path class="wisp soft" style="animation-delay:2.2s;animation-duration:4.0s" d="M0 0 C 6 -9, -6 -17, 0 -26 S 6 -42, 0 -52"/></g>
+      <g transform="translate(346 154)"><path class="wisp soft" style="animation-delay:3.0s;animation-duration:4.4s" d="M0 0 C -6 -9, 6 -17, 0 -26 S -6 -42, 0 -50"/></g>
+      <g transform="translate(308 154)"><path class="wisp thin" style="animation-delay:0.15s;animation-duration:4.2s" d="M0 0 C -6 -9, 6 -17, 0 -26 S -6 -42, 0 -50"/></g>
+      <g transform="translate(318 154)"><path class="wisp thin" style="animation-delay:1.5499999999999998s;animation-duration:3.8s" d="M0 0 C 6 -9, -6 -17, 0 -26 S 6 -42, 0 -52"/></g>
+      <g transform="translate(327 154)"><path class="wisp thin" style="animation-delay:0.85s;animation-duration:4.6s" d="M0 0 C -7 -10, 7 -18, 0 -28 S -7 -44, 0 -56"/></g>
+      <g transform="translate(336 154)"><path class="wisp thin" style="animation-delay:2.35s;animation-duration:4.0s" d="M0 0 C 6 -9, -6 -17, 0 -26 S 6 -42, 0 -52"/></g>
+      <g transform="translate(346 154)"><path class="wisp thin" style="animation-delay:3.15s;animation-duration:4.4s" d="M0 0 C -6 -9, 6 -17, 0 -26 S -6 -42, 0 -50"/></g>
+      <circle class="puff" cx="314" cy="152" r="1.8" style="animation-delay:0.5s;animation-duration:3.4s"/>
+      <circle class="puff" cx="330" cy="152" r="1.8" style="animation-delay:1.8s;animation-duration:3.9s"/>
+      <circle class="puff" cx="341" cy="152" r="1.8" style="animation-delay:2.9s;animation-duration:3.6s"/>
+      <circle class="puff" cx="322" cy="152" r="1.8" style="animation-delay:3.6s;animation-duration:4.1s"/>
     </g>
 
-    <path d="M352 178 h16 a12 12 0 0 1 0 24 h-14" fill="none" stroke="#6effa8" stroke-width="5" stroke-linecap="round"/>
-    <path d="M298 170 H356 V190 Q356 206 340 206 H314 Q298 206 298 190 Z" fill="#122a1f" stroke="#6effa8" stroke-width="3" stroke-linejoin="round"/>
-    <ellipse cx="327" cy="170" rx="29" ry="5" fill="#1b3a2a" stroke="#6effa8" stroke-width="3"/>
-    <path class="heart" d="M327 197 c-9 -6 -12 -11 -12 -15 a6 6 0 0 1 12 -1 a6 6 0 0 1 12 1 c0 4 -3 9 -12 15z" fill="#6effa8"/>
+    <path d="M352 171 h16 a12 12 0 0 1 0 24 h-14" fill="none" stroke="#6effa8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M298 160 H356 V190 Q356 206 340 206 H314 Q298 206 298 190 Z" fill="#122a1f" stroke="#6effa8" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="327" cy="160" rx="29" ry="5" fill="#1b3a2a" stroke="#6effa8" stroke-width="3"/>
+    <path class="heart" d="M327 195 c-9 -6 -12 -11 -12 -15 a6 6 0 0 1 12 -1 a6 6 0 0 1 12 1 c0 4 -3 9 -12 15z" fill="#6effa8"/>
   </g>
 
   <!-- prato -->
   <ellipse cx="327" cy="209" rx="40" ry="5" fill="#1b3a2a" stroke="#6effa8" stroke-opacity=".6" stroke-width="2"/>
 
   <!-- rodapé -->
-  <text x="200" y="262" text-anchor="middle" font-family="Fira Code, monospace" font-size="14" font-weight="700" fill="#6effa8">coffee.drink() &amp;&amp; code.run()</text>
-  <text x="200" y="282" text-anchor="middle" font-family="Fira Code, monospace" font-size="11" fill="#d6f5e3" fill-opacity=".55">// ravenastar</text>
+  <text x="200" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#6effa8">coffee.drink() &amp;&amp; code.run()</text>
+  <text x="148" y="282" font-size="11" fill="#d6f5e3" fill-opacity=".6">// RavenaStar</text>
+  <g transform="translate(246 279) scale(.55) translate(-327 -189)">
+    <path class="heart" d="M327 197 c-9 -6 -12 -11 -12 -15 a6 6 0 0 1 12 -1 a6 6 0 0 1 12 1 c0 4 -3 9 -12 15z" fill="#6effa8"/>
+  </g>
 </svg>
