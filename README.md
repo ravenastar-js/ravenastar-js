@@ -6,6 +6,8 @@
 
 <img src="img/code-coffee.svg" alt="banner" width="320" />
 
+---
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=6EFFA8&background=6EFFA800&center=true&vCenter=true&repeat=false&width=735&lines=Hello+World%2C+I'm+RavenaStar.)](https://git.io/typing-svg)
 
 [![Bluesky](https://img.shields.io/badge/Bluesky-000000?style=for-the-badge&logo=bluesky&logoColor=6effa8&labelColor=0c1a13)](https://bsky.app/profile/did:plc:5oq3y2lkt26l7dy6ffnoukll)
