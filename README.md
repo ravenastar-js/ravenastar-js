@@ -6,7 +6,7 @@
 
 <img src="img/code-coffee.svg" alt="banner" width="320" />
 
-<img src="img/natal-ravenastar.svg" alt="banner natal" />
+<img src="img/ano-novo-ravenastar.svg" alt="banner ano novo" />
 
 ---
 
