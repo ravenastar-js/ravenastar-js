@@ -100,7 +100,11 @@
 <br>
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/2fbf71/ravenastar-js" alt="GitHub Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravenastar-js/ravenastar-js/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ravenastar-js/ravenastar-js/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ravenastar-js/ravenastar-js/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
