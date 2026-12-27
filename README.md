@@ -17,7 +17,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=6effa8&labelColor=0c1a13)](https://www.instagram.com/ravenastar.js)
 [![Linktree](https://img.shields.io/badge/RavenaStar-000000?style=for-the-badge&logo=linktree&logoColor=6effa8&labelColor=0c1a13)](https://linktr.ee/ravenastar)
 
-<a href="https://ravenastar.com/lacrima"><img src="img/lacrima-button.svg" alt="LACRIMA" width="180" /></a>
+<a href="https://ravenastar.com/lacrima"><img src="img/lacrima-button.svg" alt="LACRIMA" width="150" /></a>
 
 </div>
 
