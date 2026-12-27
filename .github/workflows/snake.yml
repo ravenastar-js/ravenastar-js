@@ -1,12 +1,22 @@
 name: generate snake animation
 
 on:
+  # roda automaticamente a cada 12 horas
   schedule:
     - cron: "0 */12 * * *"
+
+  # permite rodar manualmente a qualquer momento
   workflow_dispatch:
+
+  # roda a cada push na branch main
   push:
     branches:
       - main
+
+# evita duas execuções escrevendo na branch output ao mesmo tempo
+concurrency:
+  group: snake-output
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -16,6 +26,7 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      # gera a cobrinha a partir do gráfico de contribuições, em SVG claro e escuro nos verdes do perfil
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,11 +34,15 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#2fbf71&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
             dist/github-contribution-grid-snake-dark.svg?color_snake=#6effa8&color_dots=#0c1a13,#123524,#1d5c3a,#2fbf71,#6effa8
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # publica os SVGs na branch output, de onde o README lê
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
+          commit_message: "💚"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
