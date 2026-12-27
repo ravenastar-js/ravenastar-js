@@ -7,8 +7,20 @@ USER = os.environ.get("GITHUB_USER", "ravenastar-js")
 PITCH, CELL = 16, 12
 START_LEN = 4          # tamanho inicial da cobrinha, em quadradinhos
 MAX_LEN = 32           # tamanho máximo: cresce aos poucos até aqui
-STEP_MS = 80           # tempo por passo
-PAUSE_MS = 2000        # pausa no fim antes de recomeçar
+STEP_MS = 90           # tempo por passo
+TEXT_MS = 6000         # tempo da escrita XRAV M13 no fim, antes de recomeçar
+
+# letras 5x7 da escrita final
+FONT = {
+    "X": ["#...#", ".#.#.", "..#..", "..#..", "..#..", ".#.#.", "#...#"],
+    "R": ["####.", "#...#", "#...#", "####.", "#.#..", "#..#.", "#...#"],
+    "A": [".###.", "#...#", "#...#", "#####", "#...#", "#...#", "#...#"],
+    "V": ["#...#", "#...#", "#...#", "#...#", "#...#", ".#.#.", "..#.."],
+    "M": ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#"],
+    "1": ["..#..", ".##..", "..#..", "..#..", "..#..", "..#..", ".###."],
+    "3": [".###.", "#...#", "....#", "..##.", "....#", "#...#", ".###."],
+}
+WORD = "XRAV M13"
 
 THEMES = {
     "github-contribution-grid-snake.svg": {
@@ -60,14 +72,30 @@ def fetch_grid():
     return grid, cols
 
 def route(cols):
-    """Caminho serpenteando coluna a coluna, com entrada e saída."""
+    """Caminho horizontal, linha a linha, com entrada e saída."""
     pts = [(-START_LEN + i, 0) for i in range(START_LEN)]  # entra pela esquerda
-    for x in range(cols):
-        rows = range(7) if x % 2 == 0 else range(6, -1, -1)
-        pts += [(x, y) for y in rows]
+    for y in range(7):
+        cols_range = range(cols) if y % 2 == 0 else range(cols - 1, -1, -1)
+        pts += [(x, y) for x in cols_range]
     last = pts[-1]
-    pts += [(last[0] + i, last[1]) for i in range(1, 8)]   # sai pela direita
+    pts += [(last[0] + i, last[1]) for i in range(1, MAX_LEN + 3)]  # sai inteira pela direita
     return pts
+
+def word_cells(cols):
+    """Quadradinhos que formam a palavra final, centrados na grade."""
+    width = sum(3 if ch == " " else 5 for ch in WORD) + len(WORD) - 1
+    x0 = max(0, (cols - width) // 2)
+    cells, x = set(), x0
+    for ch in WORD:
+        if ch == " ":
+            x += 4
+            continue
+        for y, row in enumerate(FONT[ch]):
+            for dx, px in enumerate(row):
+                if px == "#":
+                    cells.add((x + dx, y))
+        x += 6
+    return cells
 
 def center(p):
     return (p[0] * PITCH + PITCH // 2, p[1] * PITCH + PITCH // 2)
@@ -75,7 +103,7 @@ def center(p):
 def build_svg(grid, cols, theme):
     pts = route(cols)
     n = len(pts)
-    total_ms = n * STEP_MS + PAUSE_MS
+    total_ms = n * STEP_MS + TEXT_MS
     frac = lambda i: f"{i * STEP_MS / total_ms:.5f}"
     total_food = sum(1 for v in grid.values() if v > 0)
     eaten, lengths = 0, []
@@ -93,6 +121,8 @@ def build_svg(grid, cols, theme):
     for i, p in enumerate(pts):
         if grid.get(p, 0) > 0:
             eat_step[p] = i
+    word = word_cells(cols)
+    text_start = n * STEP_MS
     cells = []
     for x in range(cols):
         for y in range(7):
@@ -100,11 +130,18 @@ def build_svg(grid, cols, theme):
             color = theme["dots"][level]
             rect = (f'<rect x="{x*PITCH+2}" y="{y*PITCH+2}" width="{CELL}" height="{CELL}" '
                     f'rx="2" fill="{color}">')
+            phases = [(0, color)]
             if level > 0:
-                t = frac(eat_step[(x, y)])
+                phases.append((eat_step[(x, y)] * STEP_MS, theme["dots"][0]))
+            if (x, y) in word:
+                reveal = text_start + x * 45  # a escrita acende da esquerda para a direita
+                phases.append((reveal, theme["snake"]))
+            if len(phases) > 1:
+                values = ";".join(c for _, c in phases)
+                key_times = ";".join(f"{t / total_ms:.5f}" for t, _ in phases)
                 rect += (f'<animate attributeName="fill" calcMode="discrete" '
-                         f'values="{color};{theme["dots"][0]};{color}" '
-                         f'keyTimes="0;{t};1" dur="{total_ms}ms" repeatCount="indefinite"/>')
+                         f'values="{values}" keyTimes="{key_times}" '
+                         f'dur="{total_ms}ms" repeatCount="indefinite"/>')
             cells.append(rect + "</rect>")
     key_points = ";".join(f"{i/(n-1):.5f}" for i in range(n))
     w, h = cols * PITCH, 7 * PITCH
