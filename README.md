@@ -18,6 +18,8 @@
 [![Linktree](https://img.shields.io/badge/RavenaStar-000000?style=for-the-badge&logo=linktree&logoColor=6effa8&labelColor=0c1a13)](https://linktr.ee/ravenastar)
 
 <a href="https://ravenastar.com/lacrima"><img src="img/lacrima-button.svg" alt="LACRIMA" width="150" /></a>
+<a href="https://ravenastar.com/cybermap/"><img src="img/cybermap-button.svg" alt="CYBERMAP" width="150" /></a>
+<a href="https://focoemsec.com.br/"><img src="img/focoemsec-button.svg" alt="FOCO EM SEC" width="150" /></a>
 
 </div>
 
