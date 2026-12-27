@@ -100,7 +100,7 @@
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravenastar-js&theme=xcode&bg_color=0c1a13&color=6effa8&line=6effa8&point=ffffff&area_color=6effa8&title_color=6effa8&area=true&hide_border=true&custom_title=GitHub%20Activity%20Graph" />
+  <img src="https://ghchart.rshah.org/2fbf71/ravenastar-js" alt="GitHub Activity Graph" />
 </div>
 
 ---
