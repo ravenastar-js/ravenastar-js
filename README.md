@@ -28,8 +28,8 @@
 
 <div align="center">
 
-<details>
-<summary><b><img src="https://api.iconify.design/mdi/code-braces.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Desenvolvimento</b></summary>
+<details open>
+<summary><h3><img src="https://api.iconify.design/mdi/code-braces.svg?color=%236effa8" width="22" height="22" style="vertical-align: middle;" /> Desenvolvimento <sub>(30)</sub></h3></summary>
 <br>
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=6effa8&labelColor=0c1a13)](https://javascript.com/)
@@ -66,7 +66,7 @@
 </details>
 
 <details>
-<summary><b><img src="https://api.iconify.design/mdi/laptop.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Ambiente</b></summary>
+<summary><h3><img src="https://api.iconify.design/mdi/laptop.svg?color=%236effa8" width="22" height="22" style="vertical-align: middle;" /> Ambiente <sub>(19)</sub></h3></summary>
 <br>
 
 [![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=6effa8&labelColor=0c1a13)](https://git-scm.com/)
@@ -93,7 +93,7 @@
 </details>
 
 <details>
-<summary><b><img src="https://api.iconify.design/mdi/shield-check.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Segurança & OSINT</b></summary>
+<summary><h3><img src="https://api.iconify.design/mdi/shield-check.svg?color=%236effa8" width="22" height="22" style="vertical-align: middle;" /> Segurança & OSINT <sub>(19)</sub></h3></summary>
 <br>
 
 [![OSINT](https://img.shields.io/badge/OSINT-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xMiA5YTMgMyAwIDAgMSAzIDNhMyAzIDAgMCAxLTMgM2EzIDMgMCAwIDEtMy0zYTMgMyAwIDAgMSAzLTNtNS44NiAxMC4zMUMxNi4yMyAyMS4yMiAxNC4yOCAyMi40NSAxMiAyM2MtMi41Ni0uNjEtNC43LTIuMDctNi40Mi00LjM3QzMuODYgMTYuMzQgMyAxMy44IDMgMTFWNWw5LTRsOSA0djZjMCAyLjM5LS42NCA0LjYxLTEuOTIgNi42N2wtMi45MS0yLjkxYy41Mi0uNzkuODMtMS43Ni44My0yLjc2YTUgNSAwIDAgMC01LTVhNSA1IDAgMCAwLTUgNWE1IDUgMCAwIDAgNSA1YzEgMCAxLjk3LS4zMSAyLjc2LS44M3oiLz48L3N2Zz4=&logoColor=6effa8&labelColor=0c1a13)](https://xrav.win/recon/links)
