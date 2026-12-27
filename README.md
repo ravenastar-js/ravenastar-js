@@ -28,15 +28,27 @@
 
 <div align="center">
 
-**<img src="https://api.iconify.design/mdi/code-braces.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Desenvolvimento**
+<details>
+<summary><b><img src="https://api.iconify.design/mdi/code-braces.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Desenvolvimento</b></summary>
+<br>
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=6effa8&labelColor=0c1a13)](https://javascript.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=6effa8&labelColor=0c1a13)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=6effa8&labelColor=0c1a13)](https://www.python.org/)
+[![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=6effa8&labelColor=0c1a13)](https://www.java.com/)
+[![PHP](https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=6effa8&labelColor=0c1a13)](https://www.php.net/)
+[![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=6effa8&labelColor=0c1a13)](https://devdocs.io/c/)
+[![C++](https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=6effa8&labelColor=0c1a13)](https://isocpp.org/)
+[![Go](https://img.shields.io/badge/Go-000000?style=flat-square&logo=go&logoColor=6effa8&labelColor=0c1a13)](https://go.dev/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=6effa8&labelColor=0c1a13)](https://www.rust-lang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=6effa8&labelColor=0c1a13)](https://nodejs.org/en/)
 [![HTML](https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=6effa8&labelColor=0c1a13)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-000000?style=flat-square&logo=css&logoColor=6effa8&labelColor=0c1a13)](https://developer.mozilla.org/en-US/docs/web/CSS)
 [![Tailwind](https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=6effa8&labelColor=0c1a13)](https://devdocs.io/tailwindcss/)
+[![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=6effa8&labelColor=0c1a13)](https://react.dev/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=6effa8&labelColor=0c1a13)](https://nextjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=6effa8&labelColor=0c1a13)](https://vite.dev/)
+[![Astro](https://img.shields.io/badge/Astro-000000?style=flat-square&logo=astro&logoColor=6effa8&labelColor=0c1a13)](https://astro.build/)
 [![Regex](https://img.shields.io/badge/Regex-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzZlZmZhOCI%2BPHBhdGggZmlsbD0iIzZlZmZhOCIgZD0iTTE2IDE2LjkyYy0uMzMuMDUtLjY2LjA4LTEgLjA4cy0uNjctLjAzLTEtLjA4di0zLjUxbC0yLjUgMi40OGMtLjUtLjM5LTEtLjg5LTEuMzktMS4zOWwyLjQ4LTIuNUg5LjA4Yy0uMDUtLjMzLS4wOC0uNjYtLjA4LTFzLjAzLS42Ny4wOC0xaDMuNTFsLTIuNDgtMi41Yy4xOS0uMjUuMzktLjUuNjUtLjc0Yy4yNC0uMjYuNDktLjQ2Ljc0LS42NUwxNCA4LjU5VjUuMDhjLjMzLS4wNS42Ni0uMDggMS0uMDhzLjY3LjAzIDEgLjA4djMuNTFsMi41LTIuNDhjLjUuMzkgMSAuODkgMS4zOSAxLjM5TDE3LjQxIDEwaDMuNTFjLjA1LjMzLjA4LjY2LjA4IDFzLS4wMy42Ny0uMDggMWgtMy41MWwyLjQ4IDIuNWMtLjE5LjI1LS4zOS41LS42NS43NGMtLjI0LjI2LS40OS40Ni0uNzQuNjVMMTYgMTMuNDF6TTUgMTlhMiAyIDAgMCAxIDItMmEyIDIgMCAwIDEgMiAyYTIgMiAwIDAgMS0yIDJhMiAyIDAgMCAxLTItMiIvPjwvc3ZnPg%3D%3D&logoColor=6effa8&labelColor=0c1a13)](https://devdocs.io/javascript-regexp/)
 [![PowerShell](https://img.shields.io/badge/PowerShell-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0yMS44MyA0Yy40OSAwIC44LjQuNjcuODlsLTMuMTYgMTQuMjJjLS4xMS40OS0uNTkuODktMS4wOC44OUgyLjE3Yy0uNDkgMC0uOC0uNC0uNjctLjg5TDQuNjYgNC44OUM0Ljc3IDQuNCA1LjI1IDQgNS43NCA0em0tNiAxMmgtNGMtLjQ2IDAtLjgzLjM4LS44My44NGMwIC40Ny4zNy44NS44My44NWg0Yy40NyAwIC44NS0uMzguODUtLjg1YzAtLjQ2LS4zOC0uODQtLjg1LS44NG0tMTAuMDUuMjhhLjg3Ljg3IDAgMCAwLS4yMSAxLjIyYy4yOC40Mi44NC41IDEuMjQuMjNjNy4zNS01LjE3IDcuNC01LjIzIDcuNDUtNS4yNmMuMTgtLjE2LjI3LS4zOC4yOC0uNmMuMDEtLjItLjA0LS4zNy0uMTYtLjU2TDkuNDYgNi4wM0EuODY3Ljg2NyAwIDAgMCA4LjIxIDZjLS4zNi4zMi0uMzguODgtLjA1IDEuMjRsNC4xNSA0LjQ0eiIvPjwvc3ZnPg==&logoColor=6effa8&labelColor=0c1a13)](https://learn.microsoft.com/pt-br/powershell/)
 [![Bash](https://img.shields.io/badge/Bash-000000?style=flat-square&logo=gnubash&logoColor=6effa8&labelColor=0c1a13)](https://www.gnu.org/software/bash/)
@@ -45,10 +57,17 @@
 [![SQLite](https://img.shields.io/badge/SQLite-000000?style=flat-square&logo=sqlite&logoColor=6effa8&labelColor=0c1a13)](https://www.sqlite.org/)
 [![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=6effa8&labelColor=0c1a13)](https://unity.com/pt)
 [![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=6effa8&labelColor=0c1a13)](https://www.markdownguide.org/)
+[![MDX](https://img.shields.io/badge/MDX-000000?style=flat-square&logo=mdx&logoColor=6effa8&labelColor=0c1a13)](https://mdxjs.com/)
 [![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=6effa8&labelColor=0c1a13)](https://www.json.org/json-pt.html)
+[![YAML](https://img.shields.io/badge/YAML-000000?style=flat-square&logo=yaml&logoColor=6effa8&labelColor=0c1a13)](https://yaml.org/)
+[![GraphQL](https://img.shields.io/badge/GraphQL-000000?style=flat-square&logo=graphql&logoColor=6effa8&labelColor=0c1a13)](https://graphql.org/)
 [![SVG](https://img.shields.io/badge/SVG-000000?style=flat-square&logo=svg&logoColor=6effa8&labelColor=0c1a13)](https://developer.mozilla.org/pt-BR/docs/Web/SVG)
 
-**<img src="https://api.iconify.design/mdi/laptop.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Ambiente**
+</details>
+
+<details>
+<summary><b><img src="https://api.iconify.design/mdi/laptop.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Ambiente</b></summary>
+<br>
 
 [![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=6effa8&labelColor=0c1a13)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=6effa8&labelColor=0c1a13)](https://github.com/)
@@ -63,9 +82,19 @@
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=flat-square&logo=cloudflare&logoColor=6effa8&labelColor=0c1a13)](https://www.cloudflare.com/pt-br/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=flat-square&logo=githubactions&logoColor=6effa8&labelColor=0c1a13)](https://github.com/features/actions)
 [![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xMyAxOXYtM2g4djN6bS00LjUtNkwyLjQ3IDdoNC4yNGw0Ljk2IDQuOTVjLjU4LjU5LjU4IDEuNTUgMCAyLjEyTDYuNzQgMTlIMi41eiIvPjwvc3ZnPg==&logoColor=6effa8&labelColor=0c1a13)](https://termux.dev/)
+[![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=6effa8&labelColor=0c1a13)](https://www.figma.com/)
+[![OBS Studio](https://img.shields.io/badge/OBS_Studio-000000?style=flat-square&logo=obsstudio&logoColor=6effa8&labelColor=0c1a13)](https://obsproject.com/)
+[![Firefox](https://img.shields.io/badge/Firefox-000000?style=flat-square&logo=firefox&logoColor=6effa8&labelColor=0c1a13)](https://www.mozilla.org/firefox/)
+[![Brave](https://img.shields.io/badge/Brave-000000?style=flat-square&logo=brave&logoColor=6effa8&labelColor=0c1a13)](https://brave.com/)
+[![Obsidian](https://img.shields.io/badge/Obsidian-000000?style=flat-square&logo=obsidian&logoColor=6effa8&labelColor=0c1a13)](https://obsidian.md/)
+[![Postman](https://img.shields.io/badge/Postman-000000?style=flat-square&logo=postman&logoColor=6effa8&labelColor=0c1a13)](https://www.postman.com/)
 
 
-**<img src="https://api.iconify.design/mdi/shield-check.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Segurança & OSINT**
+</details>
+
+<details>
+<summary><b><img src="https://api.iconify.design/mdi/shield-check.svg?color=%236effa8" width="18" height="18" style="vertical-align: middle;" /> Segurança & OSINT</b></summary>
+<br>
 
 [![OSINT](https://img.shields.io/badge/OSINT-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xMiA5YTMgMyAwIDAgMSAzIDNhMyAzIDAgMCAxLTMgM2EzIDMgMCAwIDEtMy0zYTMgMyAwIDAgMSAzLTNtNS44NiAxMC4zMUMxNi4yMyAyMS4yMiAxNC4yOCAyMi40NSAxMiAyM2MtMi41Ni0uNjEtNC43LTIuMDctNi40Mi00LjM3QzMuODYgMTYuMzQgMyAxMy44IDMgMTFWNWw5LTRsOSA0djZjMCAyLjM5LS42NCA0LjYxLTEuOTIgNi42N2wtMi45MS0yLjkxYy41Mi0uNzkuODMtMS43Ni44My0yLjc2YTUgNSAwIDAgMC01LTVhNSA1IDAgMCAwLTUgNWE1IDUgMCAwIDAgNSA1YzEgMCAxLjk3LS4zMSAyLjc2LS44M3oiLz48L3N2Zz4=&logoColor=6effa8&labelColor=0c1a13)](https://xrav.win/recon/links)
 [![Google Dorking](https://img.shields.io/badge/Google_Dorking-000000?style=flat-square&logo=google&logoColor=6effa8&labelColor=0c1a13)](https://www.exploit-db.com/google-hacking-database)
@@ -80,6 +109,14 @@
 [![CyberChef](https://img.shields.io/badge/CyberChef-000000?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xMi41IDEuNWMtMS43NyAwLTMuMzMgMS4xNy0zLjgzIDIuODdDOC4xNCA0LjEzIDcuNTggNCA3IDRhNCA0IDAgMCAwLTQgNGE0LjAxIDQuMDEgMCAwIDAgMyAzLjg3VjE5aDEzdi03LjEzYzEuNzYtLjQ2IDMtMi4wNSAzLTMuODdhNCA0IDAgMCAwLTQtNGMtLjU4IDAtMS4xNC4xMy0xLjY3LjM3Yy0uNS0xLjctMi4wNi0yLjg3LTMuODMtMi44N20tLjUgOWgxdjdoLTF6bS0zIDJoMXY1SDl6bTYgMGgxdjVoLTF6TTYgMjB2MWExIDEgMCAwIDAgMSAxaDExYTEgMSAwIDAgMCAxLTF2LTF6Ii8+PC9zdmc+&logoColor=6effa8&labelColor=0c1a13)](https://gchq.github.io/CyberChef/)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-000000?style=flat-square&logo=virustotal&logoColor=6effa8&labelColor=0c1a13)](https://www.virustotal.com/)
 [![Tor](https://img.shields.io/badge/Tor-000000?style=flat-square&logo=torproject&logoColor=6effa8&labelColor=0c1a13)](https://www.torproject.org/pt-BR/)
+[![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=6effa8&labelColor=0c1a13)](https://owasp.org/)
+[![John the Ripper](https://img.shields.io/badge/John_the_Ripper-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0yMiAxOHY0aC00di0zaC0zdi0zaC0zbC0yLjI2LTIuMjZjLS41NS4xNy0xLjEzLjI2LTEuNzQuMjZhNiA2IDAgMCAxLTYtNmE2IDYgMCAwIDEgNi02YTYgNiAwIDAgMSA2IDZjMCAuNjEtLjA5IDEuMTktLjI2IDEuNzR6TTcgNWEyIDIgMCAwIDAtMiAyYTIgMiAwIDAgMCAyIDJhMiAyIDAgMCAwIDItMmEyIDIgMCAwIDAtMi0yIi8%2BPC9zdmc%2B&logoColor=6effa8&labelColor=0c1a13)](https://www.openwall.com/john/)
+[![Hydra](https://img.shields.io/badge/Hydra-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xOS41IDE3SDE4YzEuMSAwIDItLjkgMi0ycy0uOS0yLTItMlY5YzAtMSAwLTItMS4wOC0yLjg2Yy4wNS0uMjEuMDgtLjQyLjA4LS42NEMxNyAzLjU3IDE1IDIgMTIuNSAyYy0yLjI2IDAtNC4xMiAxLjMxLTQuNDMgM0g2TDMuNzEgMi43OUwzIDMuNWwyIDJsLTIgMmwuNzEuNzFMNiA2aDIuMDdjLjMxIDEuNjkgMi4xNyAzIDQuNDMgM2MuNSAwIDEtLjA4IDEuNDMtLjJjLjA0LjA3LjA3LjE0LjA3LjJ2NEg4Yy0xLjEgMC0yIC45LTIgMnMuOSAyIDIgMkg2LjVBMi41IDIuNSAwIDAgMCA0IDE5LjVjMCAuMTcgMCAuMzQuMDUuNUg0Yy0xLjEgMC0yIC45LTIgMmgxNy41YTIuNSAyLjUgMCAwIDAgMC01TTEyIDVjLS41NSAwLTEtLjQ1LTEtMXMuNDUtMSAxLTFzMSAuNDUgMSAxcy0uNDUgMS0xIDEiLz48L3N2Zz4%3D&logoColor=6effa8&labelColor=0c1a13)](https://github.com/vanhauser-thc/thc-hydra)
+[![ffuf](https://img.shields.io/badge/ffuf-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xNi41IDEyYzIuNSAwIDQuNSAyIDQuNSA0LjVjMCAuODgtLjI1IDEuNzEtLjY5IDIuNGwzLjA4IDMuMUwyMiAyMy4zOWwtMy4xMi0zLjA3Yy0uNjkuNDMtMS41MS42OC0yLjM4LjY4Yy0yLjUgMC00LjUtMi00LjUtNC41czItNC41IDQuNS00LjVtMCAyYTIuNSAyLjUgMCAwIDAtMi41IDIuNWEyLjUgMi41IDAgMCAwIDIuNSAyLjVhMi41IDIuNSAwIDAgMCAyLjUtMi41YTIuNSAyLjUgMCAwIDAtMi41LTIuNU05IDRsMiAyaDhhMiAyIDAgMCAxIDIgMnYzLjgxQTYuNDggNi40OCAwIDAgMCAxNi41IDEwYTYuNSA2LjUgMCAwIDAtNi41IDYuNWMwIDEuMjkuMzcgMi41IDEgMy41SDNhMiAyIDAgMCAxLTItMlY2YzAtMS4xMS44OS0yIDItMnoiLz48L3N2Zz4%3D&logoColor=6effa8&labelColor=0c1a13)](https://github.com/ffuf/ffuf)
+[![Sherlock](https://img.shields.io/badge/Sherlock-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik05LjUgM0E2LjUgNi41IDAgMCAxIDE2IDkuNWMwIDEuNjEtLjU5IDMuMDktMS41NiA0LjIzbC4yNy4yN2guNzlsNSA1bC0xLjUgMS41bC01LTV2LS43OWwtLjI3LS4yN0E2LjUyIDYuNTIgMCAwIDEgOS41IDE2QTYuNSA2LjUgMCAwIDEgMyA5LjVBNi41IDYuNSAwIDAgMSA5LjUgM20wIDJDNyA1IDUgNyA1IDkuNVM3IDE0IDkuNSAxNFMxNCAxMiAxNCA5LjVTMTIgNSA5LjUgNSIvPjwvc3ZnPg%3D%3D&logoColor=6effa8&labelColor=0c1a13)](https://github.com/sherlock-project/sherlock)
+[![Maigret](https://img.shields.io/badge/Maigret-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiM2ZWZmYTgiIGQ9Ik0xNS41IDEyYzIuNSAwIDQuNSAyIDQuNSA0LjVjMCAuODgtLjI1IDEuNzEtLjY5IDIuNGwzLjA4IDMuMUwyMSAyMy4zOWwtMy4xMi0zLjA3Yy0uNjkuNDMtMS41MS42OC0yLjM4LjY4Yy0yLjUgMC00LjUtMi00LjUtNC41czItNC41IDQuNS00LjVtMCAyYTIuNSAyLjUgMCAwIDAtMi41IDIuNWEyLjUgMi41IDAgMCAwIDIuNSAyLjVhMi41IDIuNSAwIDAgMCAyLjUtMi41YTIuNSAyLjUgMCAwIDAtMi41LTIuNU0xMCA0YTQgNCAwIDAgMSA0IDRjMCAuOTEtLjMxIDEuNzUtLjgyIDIuNDNjLS44Ni4zMi0xLjYzLjgzLTIuMjcgMS40N0wxMCAxMmE0IDQgMCAwIDEtNC00YTQgNCAwIDAgMSA0LTRNMiAyMHYtMmMwLTIuMTIgMy4zMS0zLjg2IDcuNS00Yy0uMzIuNzgtLjUgMS42Mi0uNSAyLjVjMCAxLjI5LjM4IDIuNSAxIDMuNXoiLz48L3N2Zz4%3D&logoColor=6effa8&labelColor=0c1a13)](https://github.com/soxoj/maigret)
+
+</details>
 
 <sub><img src="https://api.iconify.design/mdi/dots-horizontal.svg?color=%236effa8" width="16" height="16" style="vertical-align: middle;" /> e muito mais...</sub>
 
