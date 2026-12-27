@@ -6,7 +6,7 @@ import json, os, re, sys, urllib.request
 USER = os.environ.get("GITHUB_USER", "ravenastar-js")
 PITCH, CELL = 16, 12
 START_LEN = 4          # tamanho inicial da cobrinha, em quadradinhos
-MAX_LEN = 32           # tamanho máximo: cresce aos poucos até aqui
+MAX_LEN = 16           # tamanho máximo: cresce aos poucos até aqui
 STEP_MS = 90           # tempo por passo
 TEXT_MS = 6000         # tempo da escrita XRAV M13 no fim, antes de recomeçar
 
@@ -72,11 +72,11 @@ def fetch_grid():
     return grid, cols
 
 def route(cols):
-    """Caminho horizontal, linha a linha, com entrada e saída."""
+    """Caminho serpenteando coluna a coluna, com entrada e saída."""
     pts = [(-START_LEN + i, 0) for i in range(START_LEN)]  # entra pela esquerda
-    for y in range(7):
-        cols_range = range(cols) if y % 2 == 0 else range(cols - 1, -1, -1)
-        pts += [(x, y) for x in cols_range]
+    for x in range(cols):
+        rows = range(7) if x % 2 == 0 else range(6, -1, -1)
+        pts += [(x, y) for y in rows]
     last = pts[-1]
     pts += [(last[0] + i, last[1]) for i in range(1, MAX_LEN + 3)]  # sai inteira pela direita
     return pts
